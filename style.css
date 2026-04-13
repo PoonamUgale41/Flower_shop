@@ -33,3 +33,32 @@ header{
     z-index: 1000;
     box-shadow: 0.5rem 1rem rgba(0,0,0,0.1);
 }
+
+header .logo{
+    font-size:3rem;
+    color:#333;
+    font-weight:border;
+}
+
+header .logo span{
+    color:var(--pink);
+}
+
+header .navbar a{
+    font-size: zero;
+    padding: 0 1.5rem;
+    color: #666;
+}
+header .navbar a:hover{
+    color:var(--pink);
+}
+
+header .icon a{
+    font-size: 3rem;
+    color:#333;
+    margin-left: 1.5rem;
+}
+
+header .icon a:hover{
+    color:var(--pink);
+}
