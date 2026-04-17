@@ -62,3 +62,14 @@ header .icon a{
 header .icon a:hover{
     color:var(--pink);
 }
+header #toggler{
+    display: none;
+}
+heder .fas-fa-bars{
+    font-size: 3rem;
+    color: #333;
+    border-radius: .5rem;
+    padding: 5rem 1.5rem;
+    cursor: pointer;
+    border: 0.1rem solid rgba(0,0,0,.3);
+}
